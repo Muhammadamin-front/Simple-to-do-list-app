@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Todos</title>
+  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="app">
+  <h2>✅ My Todo-s</h2>
+
+  <div class="add-box">
+    <input id="text" type="text" placeholder="New task..." />
+    <input id="date" type="date" />
+    <button id="add">Add</button>
+  </div>
+
+  <hr />
+
+  <div class="controls">
+    <div>
+      Filter:
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="active">Active</option>
+        <option value="completed">Completed</option>
+      </select>
+    </div>
+
+    <div>
+      Sort:
+      <select>
+        <option>Added date</option>
+      </select>
+    </div>
+  </div>
+
+  <ul id="list"></ul>
+</div>
+
+
+</body>
+</html>
